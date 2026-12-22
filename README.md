@@ -2,7 +2,7 @@
 
 Word puzzle game I built from scratch during my internship at **Kompas.com**. Players connect letters to find hidden words.
 
-🎮 **Play it live:** https://play.kompas.com/games/wordconnect
+**Play it live:** https://play.kompas.com/games/wordconnect
 
 ## Features
 - Swipe or click to connect letters into words
